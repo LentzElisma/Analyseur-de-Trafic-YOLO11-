@@ -1,0 +1,5 @@
+*.mov
+**/*.mov
+.venv/
+.DS_Store
+rapport.txt
